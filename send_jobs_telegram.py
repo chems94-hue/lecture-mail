@@ -1,7 +1,8 @@
+import os
 import requests
 
-BOT_TOKEN = "7487820475:AAHl1heNbkQAoHiTgedn8x2oQuZpKX6aMK0"
-CHAT_ID = "968964130"
+BOT_TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
+CHAT_ID = os.environ["TELEGRAM_CHAT_ID"]
 BASE_URL = f"https://api.telegram.org/bot{BOT_TOKEN}/sendMessage"
 
 def send(text):
@@ -15,7 +16,7 @@ def send(text):
 # ─── NÉGOCIATEUR SITE RADIO TELECOM ───────────────────────────────────────────
 
 send("""🔍 <b>RECHERCHE EMPLOI — RÉSULTATS DU JOUR</b>
-📅 04/06/2026
+📅 02/12/2026
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━
 🟠 POSTE 1 : NÉGOCIATEUR SITE RADIO TELECOM
@@ -23,39 +24,71 @@ send("""🔍 <b>RECHERCHE EMPLOI — RÉSULTATS DU JOUR</b>
 
 jobs_negociateur = [
     {
-        "titre": "Négociateur Telecom - Sites GSM Radio H/F",
-        "entreprise": "LTd",
-        "lieu": "Éleu-Dit-Leauwette (62)",
+        "titre": "Négociateur Terrain Recherche de Sites Télécom H/F",
+        "entreprise": "France Travail",
+        "lieu": "Bagnolet (93)",
         "type": "CDI",
-        "source": "LinkedIn",
-        "lien": "https://fr.linkedin.com/jobs/view/n%C3%A9gociateur-telecom-sites-gsm-radio-h-f-at-ltd-3779231295"
+        "source": "France Travail",
+        "lien": "https://candidat.francetravail.fr/offres/recherche/detail/191HSXV"
     },
     {
-        "titre": "Négociateur de Site Radio",
-        "entreprise": "Diverses entreprises",
-        "lieu": "France",
+        "titre": "Négociateur de sites télécoms en téléphonie mobile H/F",
+        "entreprise": "France Travail",
+        "lieu": "Vénissieux (69)",
         "type": "CDI",
-        "source": "APEC",
-        "lien": "https://www.apec.fr/candidat/recherche-emploi.html/emploi?motsCles=N%C3%89GOCIATEUR+DE+SITE+RADIO"
+        "source": "France Travail",
+        "lien": "https://candidat.francetravail.fr/offres/recherche/detail/191HLTH"
     },
     {
-        "titre": "Négociateur Télécom",
-        "entreprise": "VINCI, Akinext, Eiffage, ND-Ingénierie",
-        "lieu": "France (Paris, Nantes, Saint-Herblain...)",
-        "type": "CDI/CDD",
-        "source": "APEC",
-        "lien": "https://www.apec.fr/candidat/recherche-emploi.html/emploi?motsCles=N%C3%A9gociateur+T%C3%A9l%C3%A9com"
-    },
-    {
-        "titre": "Concepteur Télécom F/H",
-        "entreprise": "Eiffage Énergie Systèmes",
-        "lieu": "Toulouse (31)",
+        "titre": "Négociateur Télécoms F/H",
+        "entreprise": "France Travail",
+        "lieu": "Mantes-la-Jolie (78)",
         "type": "CDI",
-        "source": "Indeed",
-        "lien": "https://to.indeed.com/aat9kb4jmyg9"
+        "source": "France Travail",
+        "lien": "https://candidat.francetravail.fr/offres/recherche/detail/6244360"
     },
     {
-        "titre": "Toutes offres Négociateur Telecom Mobile",
+        "titre": "Négociateur Télécoms F/H",
+        "entreprise": "France Travail",
+        "lieu": "Lieusaint (77)",
+        "type": "CDI",
+        "source": "France Travail",
+        "lien": "https://candidat.francetravail.fr/offres/recherche/detail/6239587"
+    },
+    {
+        "titre": "Négociateur Télécoms F/H",
+        "entreprise": "France Travail",
+        "lieu": "Nantes (44)",
+        "type": "CDI",
+        "source": "France Travail",
+        "lien": "https://candidat.francetravail.fr/offres/recherche/detail/6240449"
+    },
+    {
+        "titre": "Négociateur Radio Télécom F/H",
+        "entreprise": "France Travail",
+        "lieu": "Boulogne-Billancourt (92)",
+        "type": "CDI",
+        "source": "France Travail",
+        "lien": "https://candidat.francetravail.fr/offres/recherche/detail/5654081"
+    },
+    {
+        "titre": "Négociateur de Sites Radio F/H",
+        "entreprise": "France Travail",
+        "lieu": "Lyon 01 (69)",
+        "type": "CDI",
+        "source": "France Travail",
+        "lien": "https://candidat.francetravail.fr/offres/recherche/detail/5700239"
+    },
+    {
+        "titre": "Négociateur de Site Telecom H/F",
+        "entreprise": "France Travail",
+        "lieu": "Angers (49)",
+        "type": "CDI",
+        "source": "France Travail",
+        "lien": "https://candidat.francetravail.fr/offres/recherche/detail/5737636"
+    },
+    {
+        "titre": "Toutes les offres — Négociateur Télécom",
         "entreprise": "Multiples entreprises",
         "lieu": "France",
         "type": "Divers",
@@ -63,7 +96,15 @@ jobs_negociateur = [
         "lien": "https://fr.indeed.com/q-negociateur-sites-telecom-mobile-emplois.html"
     },
     {
-        "titre": "Toutes offres Négociateur Telecom",
+        "titre": "Toutes les offres — Négociateur Télécom",
+        "entreprise": "Multiples entreprises",
+        "lieu": "France",
+        "type": "Divers",
+        "source": "APEC",
+        "lien": "https://www.apec.fr/candidat/recherche-emploi.html/emploi?motsCles=N%C3%A9gociateur+T%C3%A9l%C3%A9com"
+    },
+    {
+        "titre": "Toutes les offres — Négociateur Télécom",
         "entreprise": "Multiples entreprises",
         "lieu": "France",
         "type": "Divers",
@@ -87,47 +128,71 @@ send("""━━━━━━━━━━━━━━━━━━━━━━━━
 
 jobs_cdp = [
     {
-        "titre": "Chef de Projet Déploiement H/F",
-        "entreprise": "NRJ AUDIO",
-        "lieu": "Vénissieux (69)",
+        "titre": "Chef/Cheffe de projet GSM H/F",
+        "entreprise": "France Travail",
+        "lieu": "Juvisy-sur-Orge (91)",
         "type": "CDI",
-        "source": "Indeed",
-        "lien": "https://to.indeed.com/aabfgctwg626"
+        "source": "France Travail",
+        "lien": "https://candidat.francetravail.fr/offres/recherche/detail/6105608"
     },
     {
-        "titre": "Ingénieur Réseau Projet H/F",
-        "entreprise": "Seaowl Technology Solutions",
-        "lieu": "Ollioules (83)",
+        "titre": "Chef/Cheffe de projet GSM H/F",
+        "entreprise": "France Travail",
+        "lieu": "Fontenay-aux-Roses (92)",
         "type": "CDI",
-        "source": "Indeed",
-        "lien": "https://to.indeed.com/aal98jmf2hxm"
+        "source": "France Travail",
+        "lien": "https://candidat.francetravail.fr/offres/recherche/detail/6106413"
     },
     {
-        "titre": "Conducteur de Travaux Radio H/F",
-        "entreprise": "ENSIO",
-        "lieu": "Flins-sur-Seine (78)",
+        "titre": "Chef/Cheffe de projet GSM H/F",
+        "entreprise": "France Travail",
+        "lieu": "Fresnes (94)",
         "type": "CDI",
-        "source": "Indeed",
-        "lien": "https://to.indeed.com/aas6c9txv667"
+        "source": "France Travail",
+        "lien": "https://candidat.francetravail.fr/offres/recherche/detail/6106634"
     },
     {
-        "titre": "Ingénieur Senior Telecom - Oil & Gas H/F",
-        "entreprise": "NEO2",
-        "lieu": "Paris (75)",
+        "titre": "Chef de Projet National GSM - R H/F",
+        "entreprise": "France Travail",
+        "lieu": "Meudon (92)",
         "type": "CDI",
-        "source": "Indeed",
-        "lien": "https://to.indeed.com/aaq69xslh9y8"
+        "source": "France Travail",
+        "lien": "https://candidat.francetravail.fr/offres/recherche/detail/191NGRW"
     },
     {
-        "titre": "Chef de Projet Radio Télécom",
-        "entreprise": "Diverses entreprises",
+        "titre": "Ingénieur Télécom Radio H/F",
+        "entreprise": "France Travail",
         "lieu": "France",
         "type": "CDI",
-        "source": "APEC",
-        "lien": "https://www.apec.fr/candidat/recherche-emploi.html/emploi?motsCles=Chef+de+projet+Radio+T%C3%A9l%C3%A9com"
+        "source": "France Travail",
+        "lien": "https://candidat.francetravail.fr/offres/recherche/detail/211YGLN"
     },
     {
-        "titre": "43 offres — Chef de Projet Déploiement Radio",
+        "titre": "Responsable de Projet Télécoms H/F",
+        "entreprise": "France Travail",
+        "lieu": "St Mandé (94)",
+        "type": "CDI",
+        "source": "France Travail",
+        "lien": "https://candidat.francetravail.fr/offres/recherche/detail/5890483"
+    },
+    {
+        "titre": "Chef de Projet Télécom 4G/5G Indoor Ferroviaire F/H",
+        "entreprise": "France Travail",
+        "lieu": "St Mandé (94)",
+        "type": "CDI",
+        "source": "France Travail",
+        "lien": "https://candidat.francetravail.fr/offres/recherche/detail/5885726"
+    },
+    {
+        "titre": "Chef de projet Radio F/H",
+        "entreprise": "France Travail",
+        "lieu": "Cuincy (59)",
+        "type": "CDI",
+        "source": "France Travail",
+        "lien": "https://candidat.francetravail.fr/offres/recherche/detail/5647665"
+    },
+    {
+        "titre": "Toutes les offres — Chef de Projet Déploiement Radio",
         "entreprise": "Multiples entreprises",
         "lieu": "France",
         "type": "Divers",
@@ -135,7 +200,7 @@ jobs_cdp = [
         "lien": "https://fr.linkedin.com/jobs/chef-de-projet-deploiement-radio-emplois/"
     },
     {
-        "titre": "241 offres — Chef de Projet Telecom F/H",
+        "titre": "Toutes les offres — Chef de Projet Telecom F/H",
         "entreprise": "Multiples entreprises",
         "lieu": "France",
         "type": "Divers",
@@ -143,15 +208,7 @@ jobs_cdp = [
         "lien": "https://fr.linkedin.com/jobs/chef-de-projet-telecom-f-h-emplois"
     },
     {
-        "titre": "Chef Projet Déploiement Telecom",
-        "entreprise": "Multiples entreprises",
-        "lieu": "France",
-        "type": "Divers",
-        "source": "Jooble",
-        "lien": "https://fr.jooble.org/emploi-chef-projet-deploiement-telecom"
-    },
-    {
-        "titre": "Chef de projet télécom — +70 offres",
+        "titre": "Toutes les offres — Chef de projet télécom",
         "entreprise": "Multiples entreprises",
         "lieu": "France",
         "type": "CDI/CDD/Intérim",
@@ -173,9 +230,11 @@ send("""━━━━━━━━━━━━━━━━━━━━━━━━
 ✅ <b>Envoi terminé !</b>
 
 📊 <b>Récapitulatif :</b>
-• 6 annonces Négociateur Site Radio
-• 9 annonces Chef de Projet Site Radio
-• Sources : Indeed, LinkedIn, APEC, HelloWork, Jooble
+• 8 annonces + 3 liens recherche globale — Négociateur Site Radio
+• 8 annonces + 3 liens recherche globale — Chef de Projet Site Radio
+• Sources : France Travail, Indeed, LinkedIn, APEC, HelloWork
+
+⚠️ Beaucoup d'offres issues des moteurs de recherche datent de 2025 : vérifie la date de publication sur chaque fiche avant de postuler.
 
 🔄 Relance ce script demain pour de nouvelles annonces.
 ━━━━━━━━━━━━━━━━━━━━━━━━━━""")
