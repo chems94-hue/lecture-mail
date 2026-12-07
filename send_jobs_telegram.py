@@ -15,7 +15,7 @@ def send(text):
 # ─── NÉGOCIATEUR SITE RADIO TELECOM ───────────────────────────────────────────
 
 send("""🔍 <b>RECHERCHE EMPLOI — RÉSULTATS DU JOUR</b>
-📅 04/06/2026
+📅 07/12/2026
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━
 🟠 POSTE 1 : NÉGOCIATEUR SITE RADIO TELECOM
@@ -23,52 +23,68 @@ send("""🔍 <b>RECHERCHE EMPLOI — RÉSULTATS DU JOUR</b>
 
 jobs_negociateur = [
     {
-        "titre": "Négociateur Telecom - Sites GSM Radio H/F",
-        "entreprise": "LTd",
-        "lieu": "Éleu-Dit-Leauwette (62)",
-        "type": "CDI",
-        "source": "LinkedIn",
-        "lien": "https://fr.linkedin.com/jobs/view/n%C3%A9gociateur-telecom-sites-gsm-radio-h-f-at-ltd-3779231295"
-    },
-    {
-        "titre": "Négociateur de Site Radio",
-        "entreprise": "Diverses entreprises",
-        "lieu": "France",
-        "type": "CDI",
-        "source": "APEC",
-        "lien": "https://www.apec.fr/candidat/recherche-emploi.html/emploi?motsCles=N%C3%89GOCIATEUR+DE+SITE+RADIO"
-    },
-    {
-        "titre": "Négociateur Télécom",
-        "entreprise": "VINCI, Akinext, Eiffage, ND-Ingénierie",
-        "lieu": "France (Paris, Nantes, Saint-Herblain...)",
+        "titre": "Négociateur Radio Télécom F/H",
+        "entreprise": "Commercial (H/F)",
+        "lieu": "Boulogne-Billancourt (92)",
         "type": "CDI/CDD",
-        "source": "APEC",
-        "lien": "https://www.apec.fr/candidat/recherche-emploi.html/emploi?motsCles=N%C3%A9gociateur+T%C3%A9l%C3%A9com"
+        "source": "France Travail",
+        "lien": "https://candidat.francetravail.fr/offres/recherche/detail/5654081"
     },
     {
-        "titre": "Concepteur Télécom F/H",
-        "entreprise": "Eiffage Énergie Systèmes",
-        "lieu": "Toulouse (31)",
+        "titre": "Négociateur Télécom Radio (Sites neufs) F/H",
+        "entreprise": "Commercial (H/F)",
+        "lieu": "Nantes (44)",
+        "type": "CDI/CDD",
+        "source": "France Travail",
+        "lien": "https://candidat.francetravail.fr/offres/recherche/detail/5228620"
+    },
+    {
+        "titre": "Négociateur de sites télécoms Radio DI F/H",
+        "entreprise": "Commercial (H/F)",
+        "lieu": "Versailles (78)",
+        "type": "CDI/CDD",
+        "source": "France Travail",
+        "lien": "https://candidat.francetravail.fr/offres/recherche/detail/5651471"
+    },
+    {
+        "titre": "Négociateur de Site Telecom (H/F)",
+        "entreprise": "Diverse",
+        "lieu": "Le Mans (72)",
+        "type": "CDI/CDD",
+        "source": "France Travail",
+        "lien": "https://candidat.francetravail.fr/offres/recherche/detail/5737805"
+    },
+    {
+        "titre": "Négociateur Télécom H/F",
+        "entreprise": "Diverse",
+        "lieu": "Vénissieux (69)",
+        "type": "CDI/CDD",
+        "source": "France Travail",
+        "lien": "https://candidat.francetravail.fr/offres/recherche/detail/5783435"
+    },
+    {
+        "titre": "Négociateur Télécoms H/F",
+        "entreprise": "Diverse",
+        "lieu": "Mantes-la-Jolie (78)",
+        "type": "CDI/CDD",
+        "source": "France Travail",
+        "lien": "https://candidat.francetravail.fr/offres/recherche/detail/6244360"
+    },
+    {
+        "titre": "Negociateur Telecom F/H",
+        "entreprise": "Commercial (H/F)",
+        "lieu": "Toulon (83)",
+        "type": "CDI/CDD",
+        "source": "France Travail",
+        "lien": "https://candidat.francetravail.fr/offres/recherche/detail/5653668"
+    },
+    {
+        "titre": "Négociateur Télécoms F/H",
+        "entreprise": "VINCI",
+        "lieu": "Vitrolles (13)",
         "type": "CDI",
-        "source": "Indeed",
-        "lien": "https://to.indeed.com/aat9kb4jmyg9"
-    },
-    {
-        "titre": "Toutes offres Négociateur Telecom Mobile",
-        "entreprise": "Multiples entreprises",
-        "lieu": "France",
-        "type": "Divers",
-        "source": "Indeed",
-        "lien": "https://fr.indeed.com/q-negociateur-sites-telecom-mobile-emplois.html"
-    },
-    {
-        "titre": "Toutes offres Négociateur Telecom",
-        "entreprise": "Multiples entreprises",
-        "lieu": "France",
-        "type": "Divers",
-        "source": "HelloWork",
-        "lien": "https://www.hellowork.com/fr-fr/emploi/metier_negociateur-telecom.html"
+        "source": "VINCI Jobs",
+        "lien": "https://jobs.vinci.com/en/job/vitrolles/negociateur-telecoms-f-h/1440/30344719424"
     },
 ]
 
@@ -87,76 +103,76 @@ send("""━━━━━━━━━━━━━━━━━━━━━━━━
 
 jobs_cdp = [
     {
-        "titre": "Chef de Projet Déploiement H/F",
-        "entreprise": "NRJ AUDIO",
-        "lieu": "Vénissieux (69)",
-        "type": "CDI",
-        "source": "Indeed",
-        "lien": "https://to.indeed.com/aabfgctwg626"
+        "titre": "Chef de Projet Radio H/F",
+        "entreprise": "Diverse",
+        "lieu": "Paris 01 (75)",
+        "type": "CDI/CDD",
+        "source": "France Travail",
+        "lien": "https://candidat.francetravail.fr/offres/recherche/detail/4813995"
     },
     {
-        "titre": "Ingénieur Réseau Projet H/F",
-        "entreprise": "Seaowl Technology Solutions",
-        "lieu": "Ollioules (83)",
-        "type": "CDI",
-        "source": "Indeed",
-        "lien": "https://to.indeed.com/aal98jmf2hxm"
+        "titre": "Chef de projets Radio (H/F)",
+        "entreprise": "Diverse",
+        "lieu": "Saint-Denis (93)",
+        "type": "CDI/CDD",
+        "source": "France Travail",
+        "lien": "https://candidat.francetravail.fr/offres/recherche/detail/6029651"
     },
     {
-        "titre": "Conducteur de Travaux Radio H/F",
-        "entreprise": "ENSIO",
-        "lieu": "Flins-sur-Seine (78)",
-        "type": "CDI",
-        "source": "Indeed",
-        "lien": "https://to.indeed.com/aas6c9txv667"
+        "titre": "Chef/Cheffe de projet GSM (H/F)",
+        "entreprise": "Diverse",
+        "lieu": "Fontenay-aux-Roses (92)",
+        "type": "CDI/CDD",
+        "source": "France Travail",
+        "lien": "https://candidat.francetravail.fr/offres/recherche/detail/6106413"
     },
     {
-        "titre": "Ingénieur Senior Telecom - Oil & Gas H/F",
-        "entreprise": "NEO2",
-        "lieu": "Paris (75)",
-        "type": "CDI",
-        "source": "Indeed",
-        "lien": "https://to.indeed.com/aaq69xslh9y8"
+        "titre": "Chef/Cheffe de projet GSM (H/F)",
+        "entreprise": "Diverse",
+        "lieu": "Fresnes (94)",
+        "type": "CDI/CDD",
+        "source": "France Travail",
+        "lien": "https://candidat.francetravail.fr/offres/recherche/detail/6106634"
     },
     {
-        "titre": "Chef de Projet Radio Télécom",
-        "entreprise": "Diverses entreprises",
-        "lieu": "France",
-        "type": "CDI",
-        "source": "APEC",
-        "lien": "https://www.apec.fr/candidat/recherche-emploi.html/emploi?motsCles=Chef+de+projet+Radio+T%C3%A9l%C3%A9com"
+        "titre": "Chef de Projet National GSM - R H/F",
+        "entreprise": "Diverse",
+        "lieu": "Meudon (92)",
+        "type": "CDI/CDD",
+        "source": "France Travail",
+        "lien": "https://candidat.francetravail.fr/offres/recherche/detail/191NGRW"
     },
     {
-        "titre": "43 offres — Chef de Projet Déploiement Radio",
-        "entreprise": "Multiples entreprises",
-        "lieu": "France",
-        "type": "Divers",
-        "source": "LinkedIn",
-        "lien": "https://fr.linkedin.com/jobs/chef-de-projet-deploiement-radio-emplois/"
+        "titre": "Chef de Projet Déploiements Radio H/F",
+        "entreprise": "Diverse",
+        "lieu": "Toulouse (31)",
+        "type": "CDI/CDD",
+        "source": "France Travail",
+        "lien": "https://candidat.francetravail.fr/offres/recherche/detail/1589732"
     },
     {
-        "titre": "241 offres — Chef de Projet Telecom F/H",
-        "entreprise": "Multiples entreprises",
-        "lieu": "France",
-        "type": "Divers",
-        "source": "LinkedIn",
-        "lien": "https://fr.linkedin.com/jobs/chef-de-projet-telecom-f-h-emplois"
+        "titre": "Chef de projet Radio F/H",
+        "entreprise": "Diverse",
+        "lieu": "Auberchicourt (59)",
+        "type": "CDI/CDD",
+        "source": "France Travail",
+        "lien": "https://candidat.francetravail.fr/offres/recherche/detail/6000801"
     },
     {
-        "titre": "Chef Projet Déploiement Telecom",
-        "entreprise": "Multiples entreprises",
-        "lieu": "France",
-        "type": "Divers",
-        "source": "Jooble",
-        "lien": "https://fr.jooble.org/emploi-chef-projet-deploiement-telecom"
+        "titre": "Chef de Projet Radio H/F",
+        "entreprise": "Orange (REAM)",
+        "lieu": "Vitrolles (13)",
+        "type": "CDI/CDD",
+        "source": "France Travail",
+        "lien": "https://candidat.francetravail.fr/offres/recherche/detail/5661603"
     },
     {
-        "titre": "Chef de projet télécom — +70 offres",
-        "entreprise": "Multiples entreprises",
-        "lieu": "France",
-        "type": "CDI/CDD/Intérim",
-        "source": "HelloWork",
-        "lien": "https://www.hellowork.com/fr-fr/emploi/metier_chef-de-projet-telecoms.html"
+        "titre": "Chef de Projet Télécom Radio",
+        "entreprise": "AGH Consulting",
+        "lieu": "Clermont-Ferrand (63)",
+        "type": "CDI/Freelance",
+        "source": "Free-Work",
+        "lien": "https://www.free-work.com/fr/tech-it/job-mission/responsable-telecom/chef-de-projet-telecom-radio-1"
     },
 ]
 
@@ -173,9 +189,10 @@ send("""━━━━━━━━━━━━━━━━━━━━━━━━
 ✅ <b>Envoi terminé !</b>
 
 📊 <b>Récapitulatif :</b>
-• 6 annonces Négociateur Site Radio
+• 8 annonces Négociateur Site Radio
 • 9 annonces Chef de Projet Site Radio
-• Sources : Indeed, LinkedIn, APEC, HelloWork, Jooble
+• Sources : France Travail, VINCI Jobs, Free-Work
+⚠️ Plusieurs annonces France Travail datent de 2025 : vérifier qu'elles sont toujours actives avant de postuler.
 
 🔄 Relance ce script demain pour de nouvelles annonces.
 ━━━━━━━━━━━━━━━━━━━━━━━━━━""")
